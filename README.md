@@ -14,9 +14,8 @@ I care about writing readable code and understanding what happens under the hood
 ## 🌐 Socials:
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <!-- <-- edit -->
-  <a href="https://x.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a> <!-- <-- edit -->
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> <!-- <-- edit -->
+  <a href="https://linkedin.com/in/https://www.linkedin.com/in/swati-kumari-7a240328b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <!-- <-- edit -->
+  <a href="mailto:swati.kumari7205gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> <!-- <-- edit -->
 </p>
 
 ---
@@ -51,8 +50,8 @@ I care about writing readable code and understanding what happens under the hood
 
 ## 📊 GitHub Stats:
 
-<img width="420" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats">
+<img width="420" src="https://github-readme-stats.vercel.app/api?username=sizzywizzy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats">
 
-<img width="420" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="streak">
+<img width="420" src="https://github-readme-streak-stats.herokuapp.com/?user=sizzywizzy&theme=tokyonight&hide_border=true" alt="streak">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs">
+<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sizzywizzy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs">
