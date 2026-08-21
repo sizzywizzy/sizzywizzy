@@ -43,11 +43,3 @@ I care about writing readable code and understanding what happens under the hood
 </p>
 
 ---
-
-## 📊 GitHub Stats:
-
-<img width="420" src="https://github-readme-stats.vercel.app/api?username=sizzywizzy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats">
-
-<img width="420" src="https://github-readme-streak-stats.herokuapp.com/?user=sizzywizzy&theme=tokyonight&hide_border=true" alt="streak">
-
-<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sizzywizzy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs">
