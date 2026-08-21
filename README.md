@@ -7,7 +7,7 @@
 ## 🏹 About Me:
 
 Backend & AI-systems developer who likes turning messy problems into clean, well-tested APIs.
-I care about system design, readable code, and shipping things that actually run. Always leveling up — currently going deeper on **distributed systems and DevOps**.
+I care about writing readable code and understanding what happens under the hood. Right now I'm going deep on **system design**, **low-level C++**, and **operating systems**.
 
 ---
 
