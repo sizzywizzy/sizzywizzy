@@ -1,8 +1,4 @@
-<!--
-  GITHUB PROFILE README
-  Replace every  YOUR_GITHUB_USERNAME  (5x) and the 3 social links marked  # <-- edit
-  No personal info is hardcoded — fill the links in yourself before publishing.
--->
+<!-- GITHUB PROFILE README — sizzywizzy -->
 
 ## 🏹 About Me:
 
@@ -14,8 +10,8 @@ I care about writing readable code and understanding what happens under the hood
 ## 🌐 Socials:
 
 <p align="left">
-  <a href="https://linkedin.com/in/https://www.linkedin.com/in/swati-kumari-7a240328b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <!-- <-- edit -->
-  <a href="mailto:swati.kumari7205gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> <!-- <-- edit -->
+  <a href="https://www.linkedin.com/in/swati-kumari-7a240328b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:swati.kumari7205@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
