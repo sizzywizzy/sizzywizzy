@@ -3,7 +3,7 @@
 ## 🏹 About Me:
 
 Backend & AI-systems developer who likes turning messy problems into clean, well-tested APIs.
-I care about writing readable code and understanding what happens under the hood. Right now I'm going deep on **system design**, **low-level C++**, and **operating systems**.
+I care about writing readable code and understanding what happens under the hood. Right now I'm going deep on **system design** and **low-level C++**.
 
 ---
 
